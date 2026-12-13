@@ -90,3 +90,15 @@ Give a ⭐️ if this project helped you!
 ## 👤 Authors
 
 - [@RJRP](https://www.github.com/RJRP44)
+
+---
+
+## About this fork
+
+This repository is a fork of [RJRP44/VL53L5CX-Library](https://github.com/RJRP44/VL53L5CX-Library).
+
+Start with [basic ranging](examples/ranging_basic/) to check the sensor connection. Then compare [ranging modes](examples/ranging_modes/) or try [multiple targets per zone](examples/multiple_targets_per_zone/). The [component manifest](idf_component.yml) records the ESP-IDF package metadata.
+
+## Author of the fork notes
+
+Aditya Basavaraj
